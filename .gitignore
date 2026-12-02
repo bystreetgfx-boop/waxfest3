@@ -1,0 +1,8 @@
+# Repo publico (GitHub Pages): solo sube la web.
+# Lo privado se respalda en el repo privado claude-config (respaldo/WAXFEST3).
+configuracion/
+karaoke/
+graphify-out/
+.claude/
+CLAUDE.md
+.graphifyignore
